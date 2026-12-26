@@ -35,6 +35,27 @@
   .note{font-size:.88rem;font-style:italic;color:#7a6a90;margin-top:.4rem}
   .vendors{background:var(--lav);border:1px solid #d9c8ef;border-radius:1rem;padding:2rem 1.6rem;text-align:center;margin-bottom:2.6rem}
   .vendors p{max-width:40rem;margin:0 auto;color:#4a3d5c}
+  .stats{display:flex;flex-wrap:wrap;gap:1rem;justify-content:center;margin:1.6rem 0 .4rem}
+  .stat{background:#fff;border:1px solid #d9c8ef;border-radius:.9rem;padding:1rem 1.5rem;min-width:9.5rem;box-shadow:0 3px 12px rgba(59,35,84,.08)}
+  .stat .num{font-size:2rem;color:var(--purple);line-height:1}
+  .stat .lbl{font-family:Arial,Helvetica,sans-serif;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:#7a6a90;margin-top:.35rem}
+  .booth-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(13.5rem,1fr));gap:1rem;margin-bottom:1rem}
+  .booth{background:linear-gradient(160deg,#fff 0%,#f7f0fc 100%);border:1.5px dashed #b794dd;border-radius:.9rem;padding:1.35rem 1.2rem;text-align:center;position:relative}
+  .booth .icon{font-size:2rem;line-height:1}
+  .booth h3{font-size:1.05rem;color:var(--plum);margin:.55rem 0 .35rem}
+  .booth p{font-size:.92rem;color:#4a3d5c}
+  .booth .demo-tag{display:inline-block;margin-top:.7rem;font-family:Arial,Helvetica,sans-serif;font-size:.66rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#8a6d2f;background:#f6ead0;border:1px solid var(--gold-light);border-radius:999px;padding:.28rem .7rem}
+  .showcase-note{text-align:center;font-style:italic;color:#7a6a90;font-size:.92rem;margin-bottom:2.6rem}
+  .vision{background:radial-gradient(ellipse at 50% 0%,#55327a 0%,var(--plum) 60%,#241536 100%);color:#e6d9f5;border-radius:1rem;padding:2.2rem 1.6rem;text-align:center;margin-bottom:2.6rem;position:relative;overflow:hidden}
+  .vision::before{content:"💎";position:absolute;top:.6rem;right:1rem;font-size:1.4rem;opacity:.55}
+  .vision h2{color:#fff}
+  .vision .rule{background:linear-gradient(90deg,var(--gold-light),var(--gold))}
+  .vision p{max-width:38rem;margin:0 auto 1.4rem;color:#ddd0ee}
+  .vision-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(13rem,1fr));gap:1rem;text-align:left}
+  .vision-card{background:rgba(255,255,255,.07);border:1px solid rgba(232,207,143,.35);border-radius:.8rem;padding:1.15rem 1.1rem}
+  .vision-card h3{font-size:1rem;color:var(--gold-light);margin-bottom:.4rem}
+  .vision-card p{font-size:.92rem;margin:0;color:#e6d9f5}
+  .vision .someday{margin:1.4rem auto 0;font-style:italic;font-size:.94rem;color:#cdbce6}
   footer{background:var(--plum);color:#e6d9f5;text-align:center;padding:2.2rem 1.25rem;font-size:.95rem}
   footer .gold{color:var(--gold-light)}
   footer a{color:#fff}
@@ -103,6 +124,74 @@
     <h2>Over 15 Small Businesses, One Roof</h2>
     <div class="rule"></div>
     <p>When you shop with us, you're supporting over 15 small businesses all under one roof — local vendors and artists with booths throughout the boutique. Owner Cheryl Rees has kept this corner of Hamilton shopping local for 11 years.</p>
+    <div class="stats">
+      <div class="stat"><div class="num">15+</div><div class="lbl">Small Businesses</div></div>
+      <div class="stat"><div class="num">11</div><div class="lbl">Years in Hamilton</div></div>
+      <div class="stat"><div class="num">1</div><div class="lbl">Roof, One Link</div></div>
+    </div>
+  </div>
+
+  <h2>Meet the Booths</h2>
+  <div class="rule"></div>
+  <div class="booth-grid">
+    <div class="booth">
+      <div class="icon">👗</div>
+      <h3>Clothing &amp; Jewelry Booth</h3>
+      <p>Ladies', men's and children's clothing, jewelry and accessories.</p>
+      <span class="demo-tag">Demo Booth · Vendor Name Here</span>
+    </div>
+    <div class="booth">
+      <div class="icon">🧵</div>
+      <h3>Monogramming Booth</h3>
+      <p>Embroidery, vinyl monogramming and custom printing, made personal.</p>
+      <span class="demo-tag">Demo Booth · Vendor Name Here</span>
+    </div>
+    <div class="booth">
+      <div class="icon">🍞</div>
+      <h3>Market Favorites Booth</h3>
+      <p>Take-and-bake casseroles, sourdough, cinnamon rolls, jams and jellies.</p>
+      <span class="demo-tag">Demo Booth · Vendor Name Here</span>
+    </div>
+    <div class="booth">
+      <div class="icon">🎨</div>
+      <h3>Crafts &amp; Gifts Booth</h3>
+      <p>Handmade crafts and gift-ready finds from local makers.</p>
+      <span class="demo-tag">Demo Booth · Vendor Name Here</span>
+    </div>
+    <div class="booth">
+      <div class="icon">🕯️</div>
+      <h3>Candles &amp; Home Booth</h3>
+      <p>Candles and cozy home touches from booths throughout the shop.</p>
+      <span class="demo-tag">Demo Booth · Vendor Name Here</span>
+    </div>
+    <div class="booth">
+      <div class="icon">🏫</div>
+      <h3>School Spirit Booth</h3>
+      <p>County Charm school-spirit apparel for Harris County families.</p>
+      <span class="demo-tag">Demo Booth · Vendor Name Here</span>
+    </div>
+  </div>
+  <p class="showcase-note">Demo showcase — each booth card above is a placeholder. On the real site, every vendor gets their own name, photo and story right here.</p>
+
+  <div class="vision">
+    <h2>Imagine What This Could Grow Into</h2>
+    <div class="rule"></div>
+    <p>This one page is just the front door. With 15+ businesses under one roof, the site could grow right along with the shop — whenever, and only if, y'all ever want it to.</p>
+    <div class="vision-grid">
+      <div class="vision-card">
+        <h3>✦ A Page for Every Vendor</h3>
+        <p>Each booth gets its own page — photos, story, what's new — so customers can find their favorite maker before they even walk in.</p>
+      </div>
+      <div class="vision-card">
+        <h3>✦ Shop From Home</h3>
+        <p>Favorite finds listed online for pickup in store, so a casserole or gift is reserved before the drive over.</p>
+      </div>
+      <div class="vision-card">
+        <h3>✦ New Arrivals &amp; Events</h3>
+        <p>Fresh booths, seasonal collections and shop happenings announced in one place everyone can check.</p>
+      </div>
+    </div>
+    <p class="someday">No rush and no pressure — that's just the someday picture. This page, as it stands, is the gift.</p>
   </div>
 </main>
 
